@@ -14,10 +14,10 @@
 <title>灯市对决</title>
 <meta name="claude:search" content="灯市对决是一个原创横版2D格斗游戏。选角色后与电脑或朋友对战，有虚拟摇杆、技能冷却、连招、替身闪避和超必杀，夜晚灯笼街市风格。支持手机触屏和键盘。">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=ZCOOL+QingKe+HuangYou&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&display=swap">
 <style>
 /* 单一夜色主题；全屏横版，竖屏手机自动旋转 */
-:root{--bg:#070617;--ink:#fff3da;--dim:#b9aed8;--gold:#ffc44f;--red:#ff3d4f;--cyan:#4fe8ff;--f:"ZCOOL QingKe HuangYou","PingFang SC",sans-serif;color-scheme:dark}
+:root{--bg:#070617;--ink:#fff3da;--dim:#b9aed8;--gold:#ffc44f;--red:#ff3d4f;--cyan:#4fe8ff;--f:"ZCOOL KuaiLe","PingFang SC",sans-serif;color-scheme:dark}
 [hidden]{display:none!important}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
@@ -383,7 +383,7 @@ const BX=-300,BY=-420,bg=document.createElement('canvas');bg.width=1560;bg.heigh
  for(let i=0;i<10;i++){const x=BX+i*172,h=132+(i*41)%55,y=FLOOR-h;
   q.fillStyle='#1c0f2e';q.fillRect(x,y,160,h);roof(x,y,160,'#120a22');line('#ff8a5c55',2,[x-14,y-3,x+40,y-30,x+120,y-30,x+174,y-3],q);
   for(let j=0;j<3;j++){const wx=x+14+j*48;glow(wx+17,y+68,52,'#ff9a3c',.3,q);s=q.createLinearGradient(0,y+42,0,y+96);s.addColorStop(0,'#ffe0a0');s.addColorStop(1,'#e8702f');q.fillStyle=s;q.fillRect(wx,y+42,34,54);line('#3a1c24',3,[wx+17,y+42,wx+17,y+96],q);line('#3a1c24',3,[wx,y+66,wx+34,y+66],q)}
-  q.fillStyle='#b8323a';q.fillRect(x+55,y+6,50,30);q.fillStyle='#ffe6a8';q.font='24px "ZCOOL QingKe HuangYou",sans-serif';q.textAlign='center';q.textBaseline='middle';q.fillText(signs[i%7],x+80,y+22)}
+  q.fillStyle='#b8323a';q.fillRect(x+55,y+6,50,30);q.fillStyle='#ffe6a8';q.font='24px "ZCOOL KuaiLe",sans-serif';q.textAlign='center';q.textBaseline='middle';q.fillText(signs[i%7],x+80,y+22)}
  s=q.createLinearGradient(0,FLOOR,0,620);s.addColorStop(0,'#6b3b4c');s.addColorStop(.3,'#3b2038');s.addColorStop(1,'#130b1c');q.fillStyle=s;q.fillRect(BX,FLOOR,1560,300);
  for(let i=-16;i<30;i++)line('#1a0d2088',2,[i*70,FLOOR,480+(i*70-480)*1.9,660],q);
  for(const y of [482,508,546,600])line('#1a0d2066',2,[BX,y,1260,y],q);
@@ -740,7 +740,7 @@ function after(){const w=F.find(f=>f.wins>=3);if(!w){
  toMenu(mode==='2p'?`玩家${w.p?'二':'一'}的${w.c.name}获胜。`:`${w.c.name}赢得对决。${s}`,mode==='2p'?'胜负已分':w.p===0?'大获全胜':'惜败');
  if(mode==='2p'||w.p===0)[523,659,784,1046].forEach((n,i)=>setTimeout(()=>beep(n,.35,'triangle',.1),i*130))}
 
-function text(t,x,y,size,color,align='center'){g.font=`${size}px "ZCOOL QingKe HuangYou",sans-serif`;g.textAlign=align;g.textBaseline='middle';g.lineJoin='round';
+function text(t,x,y,size,color,align='center'){g.font=`${size}px "ZCOOL KuaiLe",sans-serif`;g.textAlign=align;g.textBaseline='middle';g.lineJoin='round';
  g.strokeStyle='#14081f';g.lineWidth=Math.max(5,size/7);g.strokeText(t,x,y+size*.05);g.fillStyle=color;g.fillText(t,x,y)}
 function gold(y,h){const s=g.createLinearGradient(0,y-h/2,0,y+h/2);s.addColorStop(.15,'#fffbe0');s.addColorStop(.5,'#ffc13d');s.addColorStop(.85,'#ff4d2f');return s}
 function hud(){
